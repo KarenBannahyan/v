@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8">
-<title>Видео</title>
+<title>Аудио</title>
 
 <style>
 body {
@@ -12,15 +12,14 @@ body {
   font-family: monospace;
 }
 
-/* маленькое видео слева */
-#videoBox {
+/* маленький блок слева */
+#audioBox {
   width: 220px;
   padding: 2px;
 }
 
-video {
+audio {
   width: 220px;
-  height: auto;
   display: block;
 }
 </style>
@@ -28,11 +27,11 @@ video {
 </head>
 <body>
 
-<div id="videoBox">
-  <video controls>
-    <source src="video.mp4" type="video/mp4">
-    Видео не поддерживается
-  </video>
+<div id="audioBox">
+  <audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+    Аудио не поддерживается
+  </audio>
 </div>
 
 </body>
